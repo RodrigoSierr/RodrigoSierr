@@ -46,19 +46,18 @@
 
 ---
 
+
 ### GitHub Stats
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=RodrigoSierr&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoSierr&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Most Used Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RodrigoSierr&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="Estadísticas de GitHub" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RodrigoSierr&layout=compact&theme=dark&hide_border=true&langs_count=8" alt="Idiomas más utilizados" />
 </p>
 
----
-
-### Contribution Activity
+### GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RodrigoSierr&theme=github-compact&hide_border=true&area=true" alt="GitHub Contribution Activity" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RodrigoSierr&theme=dark&hide_border=true" alt="Racha de contribuciones" width="100%" />
 </p>
 
 ---
